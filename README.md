@@ -102,7 +102,7 @@ jupyter nbconvert --to html notebooks/exploration.ipynb --output-dir reports --o
 
 ## Methodology
 
-- **Missing values:** Age is imputed with the group-wise median (grouped by ticket class and sex), with an indicator column recording which values were imputed. Summary statistics are compared before and after imputation to quantify the effect.
+- **Missing values:** Age is imputed with the group-wise median (grouped by ticket class, sex and title), with indicator columns recording which values were imputed. The grouping was chosen by hiding known ages and measuring how well each option predicts them. Summary statistics are compared before and after imputation to quantify the effect.
 - **Feature engineering:** new features are derived from existing columns and tested with correlation and group comparisons.
 - **Visualization:** charts use pandas, Matplotlib and Seaborn, with labelled axes, titles and a written interpretation for each.
 - **Hypothesis testing:** the choice between parametric and non-parametric tests is made after checking test assumptions. Every result reports an effect size alongside the p-value.
